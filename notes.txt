@@ -1,0 +1,14 @@
+LangChain is a framework for building applications powered by language models.
+
+LCEL stands for LangChain Expression Language. It allows developers to connect prompts, models, parsers, retrievers, and functions using the pipe operator.
+
+A Runnable is any LangChain component that can be executed using invoke, stream, or batch.
+
+RunnablePassthrough passes the original input forward unchanged. It is useful when you want to preserve the user's question while also adding retrieved context.
+
+RunnableParallel runs multiple branches at the same time using the same input. It is useful for generating summaries, keywords, questions, or multiple outputs from one input.
+
+ChromaDB is a vector database. It stores document embeddings and helps retrieve the most relevant text chunks for a user question.
+
+A document Q&A chain usually follows this process:
+load document, split document, create embeddings, store chunks in a vector database, retrieve relevant chunks, send context and question to an LLM, then return the final answer.
